@@ -1,0 +1,7 @@
+2026-12-01 09:01:12 User ali logged in
+2026-12-01 09:05:44 Failed login for user admin
+2026-12-01 09:05:50 Failed login for user admin
+2026-12-01 09:06:02 Unauthorized access attempt to /etc/shadow
+2026-12-01 09:10:31 USB inserted: Kingston 16GB
+2026-12-01 09:12:09 File deleted: payroll.xlsx
+2026-12-01 09:15:00 Root privilege escalation detected
